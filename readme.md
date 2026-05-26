@@ -27,8 +27,8 @@ The application acts as a data aggregation layer and does not persist any data.
 
 ## 🚀 Technologies Used
 
-- Java 17
-- Spring Boot
+- Java 25
+- Spring Boot 4
 - Spring Web
 - RestClient (Spring HTTP client)
 - Jackson (JSON serialization/deserialization)
